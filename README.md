@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Tiam 👋
 
-<!--
-**TiamSecure/TiamSecure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛡️ **Smart Contract Security Auditor**
 
-Here are some ideas to get you started:
+## 📊 Stats
+- 🔍 Audited: [X] contracts
+- 🐛 Found: [Y] vulnerabilities
+- 💰 Saved: [$Z] from potential hacks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Solidity, Hardhat, Foundry
+- Slither, Echidna, Mythril
+- JavaScript/TypeScript
+- OpenZeppelin, Uniswap V3
+
+## 📫 Contact
+- Twitter: @TiamSecure
+- Telegram: t.me/TiamSecure
+- Email: tiam@tiamsecure.io
+
+## 📝 Latest Audits
+- [Project A] - [Date] - [Link]
+- [Project B] - [Date] - [Link]
+
+## 📚 Learning Journey
+- [x] Solidity basics
+- [x] Hardhat setup
+- [x] First audit
+- [ ] Foundry mastery
+- [ ] First paid audit
+
+## 🤝 Open to Work
+Looking for security review opportunities!
